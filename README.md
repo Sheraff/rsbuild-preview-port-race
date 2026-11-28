@@ -5,7 +5,7 @@
 Reproduction for an Rsbuild issue: `rsbuild.preview()` picks a free port, then binds it a moment later.
 If another process takes the port in that moment, the preview fails with `EADDRINUSE`.
 
-Issue: _link added once filed_
+Issue: https://github.com/web-infra-dev/rsbuild/issues/9004
 
 ```sh
 npm install
